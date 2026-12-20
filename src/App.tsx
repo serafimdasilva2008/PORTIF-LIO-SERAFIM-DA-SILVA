@@ -227,7 +227,7 @@ export function App() {
               title="Ver perfil no GitHub"
             >
               <img
-                src="/SERAFIM PERFIL.jpeg"
+                src="/SERAFIM FOTO PRINCIPAL.jpeg"
                 alt={`Foto de ${contactInfo.name}`}
                 className="hero-photo-img"
               />
